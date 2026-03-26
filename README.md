@@ -1,0 +1,2 @@
+# Planexor
+Study planner
